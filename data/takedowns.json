@@ -1,5 +1,29 @@
 [
   {
+    "id": "leonida-gta-vi",
+    "port": "Leonida (GTA VI static recompilation)",
+    "game": "Grand Theft Auto VI (Xbox Series)",
+    "rightsHolder": "Take-Two Interactive",
+    "kind": "PC port",
+    "method": "GitHub DMCA",
+    "live": "2026-11-20",
+    "takenDown": "2026-11-24",
+    "daysOnline": 4,
+    "dateNote": "Release date is when the repository was created; it never had a release.",
+    "note": "Never playable. Take-Two asked GitHub to disable the repository and its 2,900+ forks, saying it relied on Xbox Series game files stolen and leaked on 20 November.",
+    "entry": null,
+    "sources": [
+      {
+        "label": "GitHub DMCA notice from Take-Two, 24 Nov 2026",
+        "url": "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
+      },
+      {
+        "label": "ItsNotRexed/Leonida (now 404)",
+        "url": "https://github.com/ItsNotRexed/Leonida"
+      }
+    ]
+  },
+  {
     "id": "eaglercraft",
     "port": "Eaglercraft repositories (Minecraft in the browser)",
     "game": "Minecraft",
