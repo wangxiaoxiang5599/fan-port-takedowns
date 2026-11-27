@@ -1,5 +1,25 @@
 [
   {
+    "id": "five-star-port-gta-v",
+    "port": "5★ Port (GTA V on iPhone and Mac)",
+    "game": "Grand Theft Auto V",
+    "rightsHolder": "Take-Two Interactive",
+    "kind": "PC port",
+    "method": "Cease and desist",
+    "live": "2026-10-10",
+    "takenDown": "2026-11-25",
+    "daysOnline": 46,
+    "dateNote": "Takedown date is when our daily check first saw the shutdown statement; the statement is undated.",
+    "note": "The developer wrote that Take-Two's lawyers sent a cease-and-desist and shut down the app, website, downloads and online service. He endorses no continuation or copy.",
+    "entry": "https://portedgames.com/gta-5-iphone/",
+    "sources": [
+      {
+        "label": "Developer's statement on fivestarport.site",
+        "url": "https://fivestarport.site/"
+      }
+    ]
+  },
+  {
     "id": "leonida-gta-vi",
     "port": "Leonida (GTA VI static recompilation)",
     "game": "Grand Theft Auto VI (Xbox Series)",
@@ -16,10 +36,26 @@
       {
         "label": "GitHub DMCA notice from Take-Two, 24 Nov 2026",
         "url": "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
-      },
+      }
+    ]
+  },
+  {
+    "id": "muguet-gta-v",
+    "port": "Muguet (GTA V on iPhone and Mac)",
+    "game": "Grand Theft Auto V",
+    "rightsHolder": "Take-Two Interactive",
+    "kind": "PC port",
+    "method": "GitHub DMCA",
+    "live": "2026-10-10",
+    "takenDown": "2026-11-18",
+    "daysOnline": 39,
+    "dateNote": null,
+    "note": "Native iOS and macOS runtime for the taken-down GTA V web build. Take-Two asked GitHub to disable the repository and its 263 forks.",
+    "entry": "https://portedgames.com/gta-5-mac/",
+    "sources": [
       {
-        "label": "ItsNotRexed/Leonida (now 404)",
-        "url": "https://github.com/ItsNotRexed/Leonida"
+        "label": "GitHub DMCA notice from Take-Two, 18 Nov 2026",
+        "url": "https://github.com/github/dmca/blob/master/2026/11/2026-11-18-take-two.md"
       }
     ]
   },

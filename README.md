@@ -11,22 +11,24 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555374](https://doi.org/10.5281/zenodo
 ## Summary
 
 <!-- summary:start -->
-**13 takedowns** between 2026-09-11 and 2026-11-24. Of the 10 with a known release date, the median port stayed online for **27.5 days**. 8 of 13 have no public GitHub DMCA notice.
+**15 takedowns** between 2026-09-11 and 2026-11-25. Of the 12 with a known release date, the median port stayed online for **30 days**. 9 of 15 have no public GitHub DMCA notice.
 
 | Rights holder | Takedowns |
 |---|---|
 | Activision | 5 |
+| Take-Two Interactive | 3 |
 | Mojang/Microsoft | 2 |
 | Maddy Makes Games | 1 |
 | Not named | 1 |
 | Rockstar Games | 1 |
 | SEGA | 1 |
 | SNK | 1 |
-| Take-Two Interactive | 1 |
 
 | Taken down | Port | Game | Rights holder | How | Days online |
 |---|---|---|---|---|---|
+| 2026-11-25 | 5★ Port (GTA V on iPhone and Mac) | Grand Theft Auto V | Take-Two Interactive | Cease and desist | 46 |
 | 2026-11-24 | Leonida (GTA VI static recompilation) | Grand Theft Auto VI (Xbox Series) | Take-Two Interactive | GitHub DMCA | 4 |
+| 2026-11-18 | Muguet (GTA V on iPhone and Mac) | Grand Theft Auto V | Take-Two Interactive | GitHub DMCA | 39 |
 | 2026-10-19 | Eaglercraft repositories (Minecraft in the browser) | Minecraft | Mojang/Microsoft | GitHub DMCA | ? |
 | 2026-10-17 | Open Victor Zulu: Global Flashpoint | Call of Duty: Modern Warfare 2 (2009) multiplayer | Not named | DMCA notice | 31 |
 | 2026-10-14 | Celeste WebAssembly port (web-ports/celeste) | Celeste | Maddy Makes Games | GitHub DMCA | 321 |
