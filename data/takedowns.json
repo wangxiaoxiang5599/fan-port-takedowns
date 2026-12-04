@@ -1,5 +1,45 @@
 [
   {
+    "id": "ac6recomp",
+    "port": "AC6Recomp (Ace Combat 6 native PC port)",
+    "game": "Ace Combat 6: Fires of Liberation (Xbox 360)",
+    "rightsHolder": "Bandai Namco",
+    "kind": "PC port",
+    "method": "GitHub DMCA",
+    "live": "2026-03-31",
+    "takenDown": "2026-12-03",
+    "daysOnline": 247,
+    "dateNote": null,
+    "note": "Static recompilation on the ReXGlue SDK, beta. The same notice named the author's Ace Combat X recompilation. A separate AC6 port, GracemeriaRecomp, removed its releases the same day.",
+    "entry": "https://portedgames.com/ace-combat-6-pc/",
+    "sources": [
+      {
+        "label": "GitHub DMCA notice from Bandai Namco, 3 Dec 2026",
+        "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-bandai-namco.md"
+      }
+    ]
+  },
+  {
+    "id": "rage-racer-pc",
+    "port": "Rage Racer PC",
+    "game": "Rage Racer (PS1)",
+    "rightsHolder": "Bandai Namco",
+    "kind": "PC port",
+    "method": "GitHub DMCA",
+    "live": "2026-10-21",
+    "takenDown": "2026-12-03",
+    "daysOnline": 43,
+    "dateNote": "Release date is when we first listed it; the repository is no longer readable.",
+    "note": "Source port of the PAL release on a PSY-Z compatibility layer, with alpha releases. Named in the same Bandai Namco notice as AC6Recomp.",
+    "entry": null,
+    "sources": [
+      {
+        "label": "GitHub DMCA notice from Bandai Namco, 3 Dec 2026",
+        "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-bandai-namco.md"
+      }
+    ]
+  },
+  {
     "id": "five-star-port-gta-v",
     "port": "5★ Port (GTA V on iPhone and Mac)",
     "game": "Grand Theft Auto V",

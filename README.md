@@ -11,12 +11,13 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555374](https://doi.org/10.5281/zenodo
 ## Summary
 
 <!-- summary:start -->
-**15 takedowns** between 2026-09-11 and 2026-11-25. Of the 12 with a known release date, the median port stayed online for **30 days**. 9 of 15 have no public GitHub DMCA notice.
+**17 takedowns** between 2026-09-11 and 2026-12-03. Of the 14 with a known release date, the median port stayed online for **31.5 days**. 9 of 17 have no public GitHub DMCA notice.
 
 | Rights holder | Takedowns |
 |---|---|
 | Activision | 5 |
 | Take-Two Interactive | 3 |
+| Bandai Namco | 2 |
 | Mojang/Microsoft | 2 |
 | Maddy Makes Games | 1 |
 | Not named | 1 |
@@ -26,6 +27,8 @@ Archived on Zenodo: [doi:10.5281/zenodo.23555374](https://doi.org/10.5281/zenodo
 
 | Taken down | Port | Game | Rights holder | How | Days online |
 |---|---|---|---|---|---|
+| 2026-12-03 | AC6Recomp (Ace Combat 6 native PC port) | Ace Combat 6: Fires of Liberation (Xbox 360) | Bandai Namco | GitHub DMCA | 247 |
+| 2026-12-03 | Rage Racer PC | Rage Racer (PS1) | Bandai Namco | GitHub DMCA | 43 |
 | 2026-11-25 | 5★ Port (GTA V on iPhone and Mac) | Grand Theft Auto V | Take-Two Interactive | Cease and desist | 46 |
 | 2026-11-24 | Leonida (GTA VI static recompilation) | Grand Theft Auto VI (Xbox Series) | Take-Two Interactive | GitHub DMCA | 4 |
 | 2026-11-18 | Muguet (GTA V on iPhone and Mac) | Grand Theft Auto V | Take-Two Interactive | GitHub DMCA | 39 |
